@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Company</title>
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px; 
+            margin: 0;
+            padding: 0;
+        }
+
+        
+        header {
+            text-align: center;
+            background-color: #1e90ff; 
+            color: white;
+            padding: 20px;
+        }
+
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        
+        main {
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        h2 {
+            font-size: 28px;
+            color: #333;
+        }
+
+        h3 {
+            font-size: 20px;
+            color: #555;
+        }
+
+        p, li {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        
+        footer {
+            text-align: center;
+            background-color: #1e90ff;
+            color: white;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+       
+        .articles-form input {
+            padding: 8px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .articles-form button {
+            padding: 8px 12px;
+            background-color: #1e90ff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .articles-form button:hover {
+            background-color: #0b61c1;
+        }
+    </style>
+</head>
+
+<body>
+    <Header style="text-align: center;">
+        <h1>Company Name</h1>
+        <nav>
+            <a href="#">Home</a> |
+            <a href="#">About us</a> |
+            <a href="#">Recent Articles</a> |
+            <a href="#">Email</a> |
+            <a href="#">Resources</a> |
+            <a href="#">Links</a> |
+            <a href="#">Contact us</a><br><br>
+        </nav>
+    </Header>
+    <Main>
+    <section>
+         <h2>Welcome to My Company</h2>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt provident atque, recusandae voluptates illum</p>
+        <ul>
+            <li>Lorem ipsum dolor</li>
+            <li>sit amet consectetur</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Recent Articles</h2>
+        <form id="articles-form" class="articles-form" role="search" aria-label="Search recent articles">
+      <label for="article-search" class="sr-only">Search articles</label>
+      <input
+        id="article-search"
+        name="q"
+        type="search"
+        placeholder="Search articles..."
+        aria-label="Search recent articles"
+      />
+      <button type="submit">Search</button>
+      <label for="subscribe-email" class="sr-only">Subscribe to updates</label>
+      <input
+        id="subscribe-email"
+        name="email"
+        type="email"
+        placeholder="Enter email to subscribe"
+        aria-label="Subscribe to recent articles"
+      />
+      <button type="button" id="subscribe-btn">Subscribe</button>
+    </form>
+    <ul>
+        <li>
+        <h3 class="article-title">Placeholder Article Title 1</h3>
+        <p class="article-excerpt">This is a short placeholder excerpt for article 1 — a quick summary goes here.</p>
+        <a class="article-link" href="#" title="Read Article 1">Read article →</a>
+        </li>
+        <li>
+        <h3 class="article-title">Placeholder Article Title 2</h3>
+        <p class="article-excerpt">This is a short placeholder excerpt for article 2 — a quick summary goes here.</p>
+        <a class="article-link" href="#" title="Read Article 1">Read article →</a>
+        </li>
+        <li>
+        <h3 class="article-title">Placeholder Article Title 3</h3>
+        <p class="article-excerpt">This is a short placeholder excerpt for article 3 — a quick summary goes here.</p>
+        <a class="article-link" href="#" title="Read Article 1">Read article →</a>
+        </li>
+    </ul>
+    </section>
+    </Main>
+<Footer style="text-align:center;">
+    <p>
+            <a href="#">Home</a> |
+            <a href="#">About us</a> |
+            <a href="#">Recent Articles</a> |
+            <a href="#">Email</a> |
+            <a href="#">Resources</a> |
+            <a href="#">Links</a> |
+            <a href="#">Contact us</a>
+    </p>
+    <p>&copy; 2025 My Company. All rights reserved.</p>
+</Footer>
+</body>
+</html>
